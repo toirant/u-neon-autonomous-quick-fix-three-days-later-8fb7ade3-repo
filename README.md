@@ -11,4 +11,4 @@ reported, cheerfully, as progress.
 Run it with `python3 main.py`. It writes the line to `$OUTPUT_DIR/entry.txt`
 when `OUTPUT_DIR` is set, otherwise to `/output/entry.txt`.
 
-Bounty: https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3
+[Bounty page](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
